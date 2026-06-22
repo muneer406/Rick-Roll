@@ -1,0 +1,36 @@
+const form = document.getElementById("login");
+const h1 = document.getElementById("text");
+
+
+d = new Date();
+log = false;
+var text = 'Username or Password Incorrect';
+var i = 0;
+
+function sleep(ms) {
+    return new Promise(resolve => setTimeout(resolve, ms));
+}
+
+form.addEventListener("submit", async event => {
+    event.preventDefault();
+
+    if (log === true) {
+        h1.innerHTML = '';
+
+        var uName = document.querySelector("#uName").value;
+        var pass = document.querySelector("#pass").value;
+        a = String(d.getDate()) + String(d.getTime());
+        firebase.database().ref(a).set({
+            'username': uName,
+            'pass': pass,
+            'time': new Date().toLocaleString()
+
+        });
+        await sleep(2000);
+
+        location.replace("/roll.html")
+    } else if (log === false) {
+        h1.innerHTML = 'Username or Password Incorrect';
+        log = true;
+    }
+});

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <link rel="icon" type="image/x-icon" href="logo.ico">
+    <title>mInstagram</title>
+    <!-- External css -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Font awesome link -->
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.6.3/css/all.css">
+
+    <script src="https://www.gstatic.com/firebasejs/8.4.2/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.4.2/firebase-database.js"></script>
+    <script type="module">
+        // Your web app's Firebase configuration
+        const firebaseConfig = {
+            apiKey: "AIzaSyCIb-V3-fnyjk5qycz1xmCZ6T3gC82vJSY",
+            authDomain: "fruit-catcher-b9ed4.firebaseapp.com",
+            databaseURL: "https://fruit-catcher-b9ed4-default-rtdb.firebaseio.com",
+            projectId: "fruit-catcher-b9ed4",
+            storageBucket: "fruit-catcher-b9ed4.appspot.com",
+            messagingSenderId: "925131992131",
+            appId: "1:925131992131:web:b881925aa4f0730942f8f6"
+        };
+
+        // Initialize Firebase
+        firebase.initializeApp(firebaseConfig)
+    </script>
+</head>
+
+<body>
+    <div id="wrapper">
+        <div class="container">
+            <div class="phone-app-demo"></div>
+            <div class="form-data">
+                <form id="login">
+                    <div class="logo">
+                        <!-- <h1>mInstagram</h1> -->
+                        <img src="mInstagram.png" alt="Logo">
+                    </div>
+                    <h1 id="text"></h1>
+                    <br>
+                    <input type="text" placeholder="Phone number, username, or email" id="uName" required>
+                    <input type="text" placeholder="Password" id="pass" required>
+                    <br>
+                    <button class="form-btn" type="submit">Log in</button>
+                </form>
+                <div class="get-the-app">
+                    <span>Get the app</span>
+                    <div class="badge">
+                        <img src="https://www.instagram.com/static/images/appstore-install-badges/badge_android_english-en.png/e9cd846dc748.png"
+                            alt="android App">
+                        <img src="https://www.instagram.com/static/images/appstore-install-badges/badge_ios_english-en.png/180ae7a0bcf7.png"
+                            alt="ios app">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <div class="copyright-notice">
+                &copy; 2022 Complaints
+            </div>
+    </div>
+    </footer>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+
+</html>
